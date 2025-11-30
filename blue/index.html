@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выберите инструкцию</title>
+    <link rel="stylesheet" href="style-main.css" id="theme-style">
+</head>
+<body>
+    <div class="theme-switcher">
+        <button onclick="toggleTheme()" class="theme-btn" title="Переключить тему">
+            <span class="theme-icon" id="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">Выберите нужную инструкцию</h1>
+            <p class="subtitle">Подробные руководства для работы с ботом</p>
+        </header>
+
+        <div class="instructions-grid">
+            <a href="instruction-1.html" class="instruction-card">
+                <div class="card-icon">📸</div>
+                <h3 class="card-title">Инструкция: правильное раздевание по фото</h3>
+                <p class="card-desc">7 ключевых шагов для идеального результата</p>
+            </a>
+            
+            <a href="instruction-2.html" class="instruction-card">
+                <div class="card-icon">🎨</div>
+                <h3 class="card-title">Инструкция: генерация фото по вашему запросу</h3>
+                <p class="card-desc">Создание идеальных изображений по промптам</p>
+            </a>
+            
+            <a href="instruction-3.html" class="instruction-card">
+                <div class="card-icon">👤</div>
+                <h3 class="card-title">Инструкция: выбор лица для создания эротики</h3>
+                <p class="card-desc">Как добиться максимального сходства лиц</p>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedTheme = localStorage.getItem('blue-theme') || 'light';
+            setTheme(savedTheme);
+        });
+
+        function toggleTheme() {
+            const currentTheme = localStorage.getItem('blue-theme') || 'light';
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            setTheme(newTheme);
+        }
+
+        function setTheme(theme) {
+            const themeStyle = document.getElementById('theme-style');
+            const themeIcon = document.getElementById('theme-icon');
+            
+            if (theme === 'dark') {
+                themeStyle.href = 'style-main-dark.css';
+                themeIcon.textContent = '☀️';
+            } else {
+                themeStyle.href = 'style-main.css';
+                themeIcon.textContent = '🌙';
+            }
+            
+            localStorage.setItem('blue-theme', theme);
+        }
+    </script>
+</body>
+</html>

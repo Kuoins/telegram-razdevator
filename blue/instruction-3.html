@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инструкция: выбор лица для создания эротики</title>
+    <link rel="stylesheet" href="style-content.css" id="theme-style">
+</head>
+<body>
+    <div class="theme-switcher">
+        <button onclick="toggleTheme()" class="theme-btn" title="Переключить тему">
+            <span class="theme-icon" id="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <div class="container">
+        <a href="index.html" class="back-button">
+            <span class="back-arrow">←</span>
+            Назад к выбору инструкций
+        </a>
+
+        <header class="header">
+            <h1 class="main-title">Инструкция: выбор лица для создания эротики</h1>
+            <p class="subtitle">Как добиться максимального сходства лиц</p>
+        </header>
+
+        <div class="content-card">
+            <div class="disclaimer">
+                <p>⚠️ <strong>Внимание:</strong> Этот материал предназначен исключительно для развлекательных целей и не направлен на оскорбление или унижение кого-либо.</p>
+                <p class="reading-time">⏱️ Время чтения ~1 мин.</p>
+            </div>
+
+            <section class="intro">
+                <h2>Идеальное совпадение лиц</h2>
+                <p>Наша нейросеть сама может вырезать лица, вы можете не делать этого. Но подбирайте фотографии строго согласно инструкции, и тогда вы получите отличный результат и человек будет похож.</p>
+                <p>Для большей схожести рекомендуем использовать 1-5 лиц(а) одного человека.</p>
+                
+                <div class="important-note">
+                    <h3>⚠️ Важное правило:</h3>
+                    <p><strong>Первое лицо — главное.</strong> Оно влияет сильнее других. Остальные нужны для лучшего сходства.</p>
+                    <p class="warning-text">❗️❗️НЕ кидайте фотографии где на фото находятся несколько человек❗️❗️</p>
+                </div>
+            </section>
+
+            <section class="steps">
+                <div class="step">
+                    <div class="step-header">
+                        <span class="step-number">1</span>
+                        <h3>Открытое и четкое лицо</h3>
+                    </div>
+                    <p>Лицо не должно быть ничем закрыто, и никакие части лица не должны быть закрыты. Фото должно быть высокого качества если увеличить лицо. Идеально подойдет лицо "как на паспорт", где человек смотрит прямо, не смеется, не закрывает глаза. ✅</p>
+                    <div class="image-placeholder">
+                        <img src="images/8.jpg" alt="Открытые части тела" class="article-image" width="700" height="350">
+                        <p class="image-caption">На первом фото черты лица вообще не понятны, на втором фото лицо наполовину закрыто, на третьем фото не понятны нижние черты лица</p>
+                    </div>
+                    <p class="good-example">👍 <strong>Отличные примеры фотографий:</strong> все фото показывают разные состояния одного человека (у девушек часто разный макияж), и разную мимику, при этом человек не смеется и лицо полностью открыто.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-header">
+                        <span class="step-number">2</span>
+                        <h3>Никаких помех на лице</h3>
+                    </div>
+                    <p>Убедитесь, что важные части лица остаются открытыми и видимыми; Никакие объекты, включая руки, волосы, чёлки, телефоны, и тому подобное, не должны закрывать лицо.</p>
+                    <div class="image-placeholder">
+                        <img src="images/9.jpg" alt="Открытые части тела" class="article-image" width="700" height="350">
+                        <p class="image-caption">1 фото ужасного качества, второе фото закрыто лицо и плохое освещение + низкое качество, ну и на третьей фотографии девушка стоит боком с закрытыми глазами и смеется. просто комбо из неподходящих фото в одном :)</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-header">
+                        <span class="step-number">3</span>
+                        <h3>Качество и освещение</h3>
+                    </div>
+                    <p>НЕ используйте фото низкого качества, плохого освещения. Увеличьте лицо на фотографии прежде чем отправить это фото в бота, если вы видите пиксели на лице, поищите другое фото, иначе бот конечно примет эту фотографию, но о схожести с человеком вы можете забыть.</p>
+                    <p>Так же не используйте фотографии где девушка стоит боком, смеется, с закрытыми глазами.</p>
+                    <div class="image-placeholder">
+                        <img src="images/10.jpg" alt="Открытые части тела" class="article-image" width="700" height="350">
+                        <p class="image-caption">Примеры неподходящих фотографий: боковые ракурсы, смех, закрытые глаза, плохое качество</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="conclusion">
+                <h2>🎉 Готово!</h2>
+                <p>Теперь, следуя инструкции, вы можете создать любую фотографию и получить качественный хороший результат со схожим лицом!</p>
+                <p class="final-note">Создавайте реалистичные изображения с идеальным совпадением лиц! 😉</p>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedTheme = localStorage.getItem('blue-theme') || 'light';
+            setTheme(savedTheme);
+        });
+
+        function toggleTheme() {
+            const currentTheme = localStorage.getItem('blue-theme') || 'light';
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            setTheme(newTheme);
+        }
+
+        function setTheme(theme) {
+            const themeStyle = document.getElementById('theme-style');
+            const themeIcon = document.getElementById('theme-icon');
+            
+            if (theme === 'dark') {
+                themeStyle.href = 'style-content-dark.css';
+                themeIcon.textContent = '☀️';
+            } else {
+                themeStyle.href = 'style-content.css';
+                themeIcon.textContent = '🌙';
+            }
+            
+            localStorage.setItem('blue-theme', theme);
+        }
+    </script>
+</body>
+</html>
